@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d111a" />
+      <stop offset="100%" stop-color="#060709" />
+    </linearGradient>
+    <linearGradient id="chromeGrad" x1="12" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="28" y1="18" x2="52" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded-square obsidian badge with subtle chrome border -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="#cbd5e1" stroke-opacity="0.28" stroke-width="1.5" />
+  <rect x="5" y="5" width="54" height="54" rx="11" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1" />
+
+  <!-- Geometric "A" in crisp chrome -->
+  <path
+    d="M14 47L25.5 17H30.5L36 31.5"
+    stroke="url(#chromeGrad)"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Precision sky-blue crossbar -->
+  <path
+    d="M18.5 37.5H29.5"
+    stroke="url(#cyanGrad)"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+
+  <!-- Geometric "V" interlocking in sky-blue & chrome -->
+  <path
+    d="M29.5 17L40 47L50.5 17"
+    stroke="url(#cyanGrad)"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
